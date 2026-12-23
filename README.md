@@ -449,6 +449,8 @@ The goal needed more steps than a run allows: 60 actions and 120 decisions by de
 - Secrets are never shown to a model. In a few setups they are sent as a value rather than typed by
   reference; see [text and secrets](docs/text-and-secrets.md#secrets-and-passwords).
 
+  <details open><summary><b>Code wiki: how this repository works</b></summary><br><a href="https://console.ironbee.dev/share/code-wiki/48fb275b-5abf-4210-87ec-d6a454862c16"><img alt="Code wiki" src="https://console.service.ironbee.dev/public/wiki-card/48fb275b-5abf-4210-87ec-d6a454862c16.svg?design=metro"></a></details>
+
 ## License
 
 [Elastic License 2.0](LICENSE) © 2026 IronBee Inc.
